@@ -14,6 +14,7 @@ import { WikiContent } from "../../models/wikiContent";
 // import Cultures from "./setting/cultures";
 // import Fauna from "./setting/fauna";
 import Kin from "./setting/kin";
+import { UseOfAi } from "./about/UseOfAi";
 
 export type HandbookPage = {
   kind: "page";
@@ -105,4 +106,16 @@ export const HANDBOOK_SECTIONS: HandbookSection[] = [
       { kind: "page", id: "religion", label: "Religions", component: Religion },
     ],
   },
+  {
+    id: "about",
+    label: "About",
+    items: [
+      {
+        kind: "page",
+        id: "use-of-ai",
+        label: "Use of AI",
+        component: UseOfAi,
+      },
+    ]
+  }
 ];
