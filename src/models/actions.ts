@@ -5,6 +5,7 @@ import { ImmediateEffect } from "./effect";
 
 export type Action = {
   name: string;
+  item?: string;
   description: string;
   skillType?: SkillType;
   roll?: boolean;

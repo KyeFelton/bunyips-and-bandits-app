@@ -11,12 +11,6 @@ export const KangarooHideArmour: Item = {
         bonus: 1,
       },
     },
-    {
-      armour: {
-        damageType: DamageType.Force,
-        bonus: 1,
-      },
-    },
   ],
   singleUse: false,
   slots: 2,

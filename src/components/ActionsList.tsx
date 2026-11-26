@@ -30,16 +30,20 @@ type ActionAttributeProps = {
 
 const ActionAttribute = ({ icon, label, value }: ActionAttributeProps) => (
   <div className="flex items-center text-muted-foreground text-sm">
-    {icon ? (
+    {icon && (
       <>
         <ActionIcon type={icon} showText />:
         <span className="ml-1 text-foreground">{value}</span>
       </>
-    ) : (
+    )}
+    {label && (
       <>
         {label && <span>{label}:</span>}
         <span className="ml-1 text-foreground">{value}</span>
       </>
+    )}
+    {!icon && !label && (
+      <span>{value}</span>
     )}
   </div>
 );
@@ -98,7 +102,12 @@ const getButtonContent = (
 
 const ActionTags = ({ action }: { action: Action }) => {
   return (
+
     <div className="flex flex-wrap gap-x-8 gap-y-3">
+      {action.item && (
+        <ActionAttribute value={action.item} />
+      )}
+
       {action.range !== Range.Self && (
         <ActionAttribute icon="range" value={action.range} />
       )}
@@ -227,7 +236,7 @@ export const ActionsList = () => {
                 </div>
               )}
             </div>
-            <div className="">
+            <div>
               <ActionTags action={action} />
             </div>
 

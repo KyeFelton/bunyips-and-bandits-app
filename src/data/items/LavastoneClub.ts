@@ -1,19 +1,33 @@
 import { Item } from "../../models/items";
 import { ItemType } from "../../enums/ItemType";
 import { DamageType } from "../../enums/DamageType";
+import { AreaOfEffect } from "../../enums/AreaOfEffect";
+import { Range } from "../../enums/Range";
+import { SkillType } from "../../enums/SkillType";
 
 export const LavastoneClub: Item = {
   name: "Lavastone club",
+  weapon: {
+    damage: {
+      type: DamageType.Force,
+      amount: 2,
+    }
+  },
   equippedEffects: [
-    {
-      weapon: {
-        damageType: DamageType.Force,
-        bonus: 2,
-      },
-    },
     {
       custom: "Your target catches fire.",
     },
+  ],
+  actions: [
+    {
+      name: "Clobber",
+      description:
+        "Deal 2 {{damage:force}} damage. Your opponent catches fire.",
+      range: Range.Close,
+      areaOfEffect: AreaOfEffect.SingleTarget,
+      staminaCost: 0,
+      skillType: SkillType.Strength,
+    }
   ],
   singleUse: false,
   slots: 2,

@@ -80,7 +80,6 @@ export function CharacterSheet() {
             <div className="flex flex-col bg-card">
               <HealthCard className="overflow-auto" />
               <ArmourStats />
-              <CombatStats />
               <SensesStats />
               <SpeedStats />
             </div>

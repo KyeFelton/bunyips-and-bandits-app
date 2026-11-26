@@ -1,16 +1,25 @@
+import { DamageType } from "../enums/DamageType";
 import { ItemLocation } from "../enums/ItemLocation";
 import { ItemType } from "../enums/ItemType";
+import { Action } from "./actions";
 import { OngoingEffect, ImmediateEffect } from "./effect";
 
 export type Item = {
   name: string;
   description?: string;
+  actions?: Action[];
   equippedEffects?: OngoingEffect[];
   consumedEffect?: ImmediateEffect;
   singleUse: boolean;
   slots: number;
   defaultCost?: number;
   itemType?: ItemType;
+  weapon?: {
+    damage: {
+      type: DamageType;
+      amount: number;
+    }
+  }
 };
 
 // Persisted per character: a player's decision, not catalog data.

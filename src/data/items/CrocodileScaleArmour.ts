@@ -8,13 +8,7 @@ export const CrocodileScaleArmour: Item = {
     {
       armour: {
         damageType: DamageType.Slash,
-        bonus: 1,
-      },
-    },
-    {
-      armour: {
-        damageType: DamageType.Force,
-        bonus: 1,
+        bonus: 2,
       },
     },
   ],

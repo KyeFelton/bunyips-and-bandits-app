@@ -123,6 +123,7 @@ export const skillLevelsAtom = atom((get) => {
 export const actionsAtom = atom((get) => {
   const skillLevels = get(skillLevelsAtom);
   const kin = get(kinAtom);
+  const items = get(characterItemsAtom);
   const actions: Action[] = [];
 
   // Add skill progression unlocked actions
@@ -140,6 +141,13 @@ export const actionsAtom = atom((get) => {
   if (kin.actions) {
     actions.push(...kin.actions);
   }
+
+  items.forEach(item => {
+    if (item.actions && (item.location === ItemLocation.Held || item.location === ItemLocation.Worn)) {
+      const itemActions = item.actions.map(action => ({ ...action, item: item.name }))
+      actions.push(...itemActions)
+    }
+  })
 
   return actions;
 });

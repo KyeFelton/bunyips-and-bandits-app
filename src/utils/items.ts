@@ -3,6 +3,7 @@ import * as Items from "../data/items";
 import { CharacterItem, InventoryStack, Item } from "../models/items";
 import { ImmediateEffect, OngoingEffect } from "../models/effect";
 import { ItemType } from "../enums/ItemType";
+import { DamageType } from "../enums/DamageType";
 
 // Catalog
 
@@ -162,9 +163,6 @@ const parseOngoingEffect = (effect: OngoingEffect): string => {
       return parseOngoingMultiplier(`{{health:${stat}}}`, modifier.multiplier);
     }
   }
-  if (effect.weapon) {
-    return `Deals ${effect.weapon.bonus} {{damage:${effect.weapon.damageType}}} damage when wielded.`;
-  }
   if (effect.skill?.bonus) {
     return parseOngoingBonus(`{{skill:${effect.skill.skillType}}}`, effect.skill.bonus);
   }
@@ -173,6 +171,8 @@ const parseOngoingEffect = (effect: OngoingEffect): string => {
   }
   return "";
 };
+
+const parseWeaponStats = (damage: { type: DamageType; amount: number }) => `Deals ${damage.amount} {{damage:${damage.type}}} damage when wielded.`
 
 const joinList = (values: string[]): string =>
   values.length < 2
@@ -200,6 +200,8 @@ export const buildDescription = (
 ): string => {
   if (item.consumedEffect) return parseConsumedEffect(item.consumedEffect);
 
+  const weaponDamge = item.weapon ? [parseWeaponStats(item.weapon.damage)] : [];
+
   const equippedEffects = item.equippedEffects ?? [];
   const armourBonuses = equippedEffects.flatMap((effect) =>
     effect.armour?.bonus === undefined
@@ -223,6 +225,7 @@ export const buildDescription = (
     .filter(Boolean);
 
   return [
+    ...weaponDamge,
     ...describeBonusGroups(armourBonuses, " armour"),
     ...describeBonusGroups(skillBonuses),
     ...otherEffects,
