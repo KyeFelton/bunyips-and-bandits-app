@@ -144,7 +144,7 @@ export const KinStep = () => {
         <div className="p-4 bg-primary/10 rounded-lg">
           <h4 className="font-semibold text-lg">{kin.name}</h4>
           <p className="text-sm text-muted-foreground mb-2">
-            {kin.species.name} <strong>·</strong> {kin.ancestry.name}
+            {kin.species.name} <strong>·</strong> {kin.ancestry}
           </p>
           <p className="text-sm text-muted-foreground">{kin.description}</p>
         </div>

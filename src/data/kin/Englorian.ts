@@ -7,13 +7,13 @@ import { SpeedRating } from "../../enums/SpeedRating";
 import imageSrc from "../../images/kin/englorian.png";
 import { Kin } from "../../models/kin";
 import { Punch } from "../actions";
-import { Engloria } from "../ancestries";
 import { Human } from "../species";
 
 export const Englorian: Kin = {
-  ancestry: Engloria,
+  ancestry: "Engloria",
   species: Human,
   name: "Englorian",
+  languages: ["Englorian"],
   description:
     "Human settlers whose ancestors originate from Engloria but have sought a new life in Downunda.",
   imageSrc,

@@ -51,7 +51,7 @@ export const Troll: WikiContent = {
     imageSrc: kin.imageSrc,
     traits: [
       { key: "Species", value: kin.species.name },
-      { key: "Ancestry", value: kin.ancestry.name },
+      { key: "Ancestry", value: kin.ancestry },
       { key: "Size", value: kin.size },
     ],
   },

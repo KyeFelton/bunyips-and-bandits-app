@@ -95,12 +95,12 @@ export const HANDBOOK_SECTIONS: HandbookSection[] = [
       //   pages: Cultures,
       // },
       // { kind: "subsection", id: "fauna", label: "Fauna", pages: Fauna },
-      {
-        kind: "page",
-        id: "languages",
-        label: "Languages",
-        component: Languages,
-      },
+      // {
+      //   kind: "page",
+      //   id: "languages",
+      //   label: "Languages",
+      //   component: Languages,
+      // },
       { kind: "page", id: "magic", label: "Magic", component: Magic },
       { kind: "page", id: "religion", label: "Religions", component: Religion },
     ],

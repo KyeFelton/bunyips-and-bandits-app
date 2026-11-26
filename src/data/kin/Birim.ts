@@ -6,12 +6,12 @@ import { SpeedRating } from "../../enums/SpeedRating";
 import imageSrc from "../../images/kin/birim.png";
 import { Kin } from "../../models/kin";
 import { Punch, Scratch } from "../actions";
-import { Downunda } from "../ancestries";
 import { Reptilian } from "../species";
 
 export const Birim: Kin = {
-  ancestry: Downunda,
+  ancestry: "Downunda",
   species: Reptilian,
+  languages: ["Birim", "Englorian"],
   name: "Birim",
   description:
     "Elusive reptiles that shelter in caves by day and wander the deserts of Downunda by night. Though rarely seen by outsiders, they are often perceived as protectors or bad fortune by the superstitious.",

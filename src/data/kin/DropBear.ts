@@ -6,13 +6,13 @@ import { SpeedRating } from "../../enums/SpeedRating";
 import imageSrc from "../../images/kin/drop bear.png";
 import { Kin } from "../../models/kin";
 import { Punch, Scratch } from "../actions";
-import { Downunda } from "../ancestries";
 import { Goblin } from "../species";
 
 export const DropBear: Kin = {
-  ancestry: Downunda,
+  ancestry: "Downunda",
   species: Goblin,
   name: "Drop Bear",
+  languages: ["Drop bear", "Englorian"],
   description:
     "Koala-like goblins notorious for building treetop villages and hunting wanderers from the forest canopy above in Downunda.",
   imageSrc,

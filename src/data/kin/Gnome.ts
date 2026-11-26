@@ -6,13 +6,13 @@ import { SpeedRating } from "../../enums/SpeedRating";
 import imageSrc from "../../images/kin/gnome.png";
 import { Kin } from "../../models/kin";
 import { Punch } from "../actions";
-import { Engloria } from "../ancestries";
 import { Delver } from "../species";
 
 export const Gnome: Kin = {
-  ancestry: Engloria,
+  ancestry: "Engloria",
   species: Delver,
   name: "Gnome",
+  languages: ["Gnomish", "Englorian"],
   description:
     "Small folk from Engloria that live in underground towns cultivating mushrooms and snails, and love big hats.",
   imageSrc,

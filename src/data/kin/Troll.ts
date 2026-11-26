@@ -6,13 +6,13 @@ import { SpeedRating } from "../../enums/SpeedRating";
 import imageSrc from "../../images/kin/troll.png";
 import { Kin } from "../../models/kin";
 import { PunchStrong } from "../actions";
-import { Engloria } from "../ancestries";
 import { Giant } from "../species";
 
 export const Troll: Kin = {
-  ancestry: Engloria,
+  ancestry: "Engloria",
   species: Giant,
   name: "Troll",
+  languages: ["Troll", "Englorian"],
   description:
     "Lichen-covered giants native to the swamps and mountains of Engloria, known for their trickery, rotten stench and love for human meat.",
   imageSrc,

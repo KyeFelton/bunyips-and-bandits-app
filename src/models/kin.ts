@@ -5,12 +5,12 @@ import { SenseType } from "../enums/SenseType";
 import { SkillType } from "../enums/SkillType";
 import { SpeedRating } from "../enums/SpeedRating";
 import { Action } from "./actions";
-import { Ancestry } from "./ancestry";
 import { Species } from "./species";
 
 export type Kin = {
-  ancestry: Ancestry;
+  ancestry: string;
   species: Species;
+  languages: string[];
   name: string;
   description: string;
   imageSrc: string;

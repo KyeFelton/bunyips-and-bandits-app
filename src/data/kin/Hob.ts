@@ -7,13 +7,13 @@ import { SpeedRating } from "../../enums/SpeedRating";
 import imageSrc from "../../images/kin/hob.png";
 import { Kin } from "../../models/kin";
 import { Punch } from "../actions";
-import { Engloria } from "../ancestries";
 import { Goblin } from "../species";
 
 export const Hob: Kin = {
-  ancestry: Engloria,
+  ancestry: "Engloria",
   species: Goblin,
   name: "Hob",
+  languages: ["Englorian"],
   description:
     "Hard-working goblins native to Engloria who are both friendly and loyal if you stay on their good side, and most comfortable in a rural homestead.",
   imageSrc,

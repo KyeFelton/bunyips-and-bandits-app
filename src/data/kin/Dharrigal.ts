@@ -7,13 +7,13 @@ import { SpeedRating } from "../../enums/SpeedRating";
 import imageSrc from "../../images/kin/dharrigal.png";
 import { Kin } from "../../models/kin";
 import { Punch } from "../actions";
-import { Downunda } from "../ancestries";
 import { Human } from "../species";
 
 export const Dharrigal: Kin = {
-  ancestry: Downunda,
+  ancestry: "Downunda",
   species: Human,
   name: "Dharrigal",
+  languages: ["Dharrigal", "Englorian"],
   description:
     "Humans with strong ancestral and cultural ties to the lands of Downunda.",
   imageSrc,

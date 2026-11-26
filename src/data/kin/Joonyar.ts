@@ -6,13 +6,13 @@ import { SpeedRating } from "../../enums/SpeedRating";
 import imageSrc from "../../images/kin/joonyar.png";
 import { Kin } from "../../models/kin";
 import { Punch } from "../actions";
-import { Downunda } from "../ancestries";
 import { Delver } from "../species";
 
 export const Joonyar: Kin = {
-  ancestry: Downunda,
+  ancestry: "Downunda",
   species: Delver,
   name: "Joonyar",
+  languages: ["Joonyar", "Englorian"],
   description:
     "Mysterious folk that hide behind shell masks and survive in the radioactive, underground lakes of Downunda.",
   imageSrc,
