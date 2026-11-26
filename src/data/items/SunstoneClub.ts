@@ -15,14 +15,14 @@ export const SunstoneClub: Item = {
   },
   equippedEffects: [
     {
-      custom: "Your target is blinded.",
+      custom: "Your target loses {{sense:sight}} for one round.",
     },
   ],
   actions: [
     {
       name: "Clobber",
       description:
-        "Deal 2 {{damage:force}} damage. Your opponent is blinded.",
+        "Deal 2 {{damage:force}} damage. Your opponent loses {{sense:sight}} for one round.",
       range: Range.Close,
       areaOfEffect: AreaOfEffect.SingleTarget,
       staminaCost: 0,

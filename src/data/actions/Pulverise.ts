@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Pulverise: Action = {
   name: "Pulverise",
   description:
-    "You pulverise your target with powerful shockwaves to deal 8 {{damage:force}} damage.",
+    "Deal 8 {{damage:force}} damage.",
   skillType: SkillType.Sonic,
   range: Range.Close,
   areaOfEffect: AreaOfEffect.SingleTarget,

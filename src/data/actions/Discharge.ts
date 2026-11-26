@@ -5,7 +5,7 @@ import { Action } from "../../models/actions";
 
 export const Discharge: Action = {
   name: "Discharge",
-  description: "Targets take 3 {{damage:electric}} damage and are stunned.",
+  description: "Deal 3 {{damage:electric}} damage and stun your opponent.",
   skillType: SkillType.Electric,
   range: Range.Self,
   areaOfEffect: AreaOfEffect.Near,

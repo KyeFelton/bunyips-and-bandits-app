@@ -15,14 +15,14 @@ export const ThunderstoneClub: Item = {
   },
   equippedEffects: [
     {
-      custom: "Your target is deafened.",
+      custom: "Your target loses {{sense:hearing}} for one round.",
     },
   ],
   actions: [
     {
       name: "Clobber",
       description:
-        "Deal 2 {{damage:force}} damage. Your opponent is deafened.",
+        "Deal 2 {{damage:force}} damage. Your opponent loses {{sense:hearing}} for one round.",
       range: Range.Close,
       areaOfEffect: AreaOfEffect.SingleTarget,
       staminaCost: 0,

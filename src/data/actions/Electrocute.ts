@@ -5,7 +5,7 @@ import { Action } from "../../models/actions";
 
 export const Electrocute: Action = {
   name: "Electrocute",
-  description: "Target takes 10 {{damage:electric}} damage and are stunned.",
+  description: "Deal 10 {{damage:electric}} damage. Your opponent is stunned.",
   skillType: SkillType.Electric,
   range: Range.Close,
   areaOfEffect: AreaOfEffect.SingleTarget,

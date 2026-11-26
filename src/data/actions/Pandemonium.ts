@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Pandemonium: Action = {
   name: "Pandemonium",
   description:
-    "You bombard the minds of near creatures with illusions. They all hallucinate for one turn. Describe the illusions that they perceive to the GM.",
+    "Near creatures hallucinate for one round. Describe the illusions that they perceive to the GM.",
   skillType: SkillType.Psychic,
   range: Range.Self,
   areaOfEffect: AreaOfEffect.Near,

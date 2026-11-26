@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Cyclone: Action = {
   name: "Cyclone",
   description:
-    "A storm rages around you. Targets lose {{sense:smell}} for one round. Any creature that attempts to move through or throw an object must pass a hard strength check to succeed.",
+    "A storm rages around you. Creatures lose {{sense:smell}} for one round. Any creature that attempts to move through or throw an object must pass a hard strength check to succeed.",
   skillType: SkillType.Kinetic,
   range: Range.Self,
   areaOfEffect: AreaOfEffect.Far,

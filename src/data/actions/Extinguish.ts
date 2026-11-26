@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Extinguish: Action = {
   name: "Extinguish",
   description:
-    "You dispel the heat of all nearby fires causing them to smother immediately.",
+    "Dispel the heat of all nearby fires causing them to smother immediately.",
   skillType: SkillType.Pyro,
   range: Range.Self,
   areaOfEffect: AreaOfEffect.Far,

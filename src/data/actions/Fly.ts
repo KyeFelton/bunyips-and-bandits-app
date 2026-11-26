@@ -5,7 +5,7 @@ import { Action } from "../../models/actions";
 
 export const Fly: Action = {
   name: "Fly",
-  description: "You fly at a fast speed.",
+  description: "Fly at a fast speed.",
   skillType: SkillType.Kinetic,
   range: Range.Self,
   areaOfEffect: AreaOfEffect.SingleTarget,

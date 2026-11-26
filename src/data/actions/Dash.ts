@@ -5,7 +5,7 @@ import { Action } from "../../models/actions";
 export const Dash: Action = {
   name: "Dash",
   description:
-    "You perform a quick dash. Move up to the distance specified for your speed stat.",
+    "Move up to the distance specified for your speed stat.",
   range: Range.Self,
   areaOfEffect: AreaOfEffect.SingleTarget,
   staminaCost: 1,

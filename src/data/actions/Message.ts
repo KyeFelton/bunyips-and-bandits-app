@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Message: Action = {
   name: "Message",
   description:
-    "You send a telepathic message to creatures of your choosing within your psychic sense.",
+    "Send a telepathic message to creatures of your choosing within perception.",
   skillType: SkillType.Psychic,
   range: Range.Self,
   areaOfEffect: AreaOfEffect.Far,

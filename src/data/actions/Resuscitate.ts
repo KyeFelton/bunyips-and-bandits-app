@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Resuscitate: Action = {
   name: "Resuscitate",
   description:
-    "You bring back to life an ally that has died in the last minute. Their body recovers 1 health.",
+    "Bring back to life an ally that has died in the last minute. They regain 1 {{health:body}}.",
   skillType: SkillType.Biotic,
   range: Range.Close,
   areaOfEffect: AreaOfEffect.SingleTarget,

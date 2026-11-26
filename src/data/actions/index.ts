@@ -1,4 +1,3 @@
-import { Strike } from "./Strike";
 import { Apparition } from "./Apparition";
 import { Attract } from "./Attract";
 import { GlowingOrb } from "./GlowingOrb";
@@ -48,7 +47,6 @@ import { SpectralHands } from "./SpectralHands";
 import { Stench } from "./Stench";
 import { SummonBeast } from "./SummonBeast";
 import { SummonHorde } from "./SummonHorde";
-import { Sweep } from "./Sweep";
 import { Taser } from "./Taser";
 import { Tornado } from "./Tornando";
 import { Torrent } from "./Torrent";
@@ -64,7 +62,6 @@ import { Morph } from "./Morph";
 import { Absorb } from "./Absorb";
 import { Burst } from "./Burst";
 import { Telekinesis } from "./Telekinesis";
-import { QuickDraw } from "./QuickDraw";
 import { Amplify } from "./Amplify";
 import { DistantNoise } from "./DistantNoise";
 import { Mimic } from "./Mimic";
@@ -77,7 +74,6 @@ import { Aim } from "./Aim";
 export {
   Meditate,
   Envisage,
-  Strike,
   Apparition,
   Attract,
   GlowingOrb,
@@ -128,7 +124,6 @@ export {
   Stench,
   SummonBeast,
   SummonHorde,
-  Sweep,
   Taser,
   Tornado,
   Torrent,
@@ -141,7 +136,6 @@ export {
   Absorb,
   Burst,
   Telekinesis,
-  QuickDraw,
   Amplify,
   DistantNoise,
   Mimic,

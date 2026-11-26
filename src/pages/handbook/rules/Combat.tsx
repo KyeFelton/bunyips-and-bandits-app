@@ -108,7 +108,7 @@ const main = (
     </p>
     <ul className="list-disc ml-4">
       <li>
-        <b>Counter</b>: Roll the same skill the attacker used.
+        <b>Counter</b>: Roll the same skill the attacker used. You can counter an attack targeting an adjacent ally.
       </li>
       <li>
         <b>Dodge</b>: Roll an Agility check. Only works against physical attacks
@@ -119,7 +119,6 @@ const main = (
         attacks.
       </li>
     </ul>
-    <p>You can also Counter an attack targeting an adjacent ally.</p>
     <p>
       Each reaction costs you one action on your next turn. If all your actions
       are spent on reactions, your next turn is skipped. You can't perform more
@@ -141,7 +140,7 @@ const main = (
     <p>
       Some actions may stun an opponent. A stunned creature cannot react to
       the next action that targets them. The stun clears after that next action
-      resolves (whether it hits or not) or the opponent takes their turn.
+      resolves (whether it hits or not) or it is now their turn.
     </p>
     <h2>Morale</h2>
     <p>

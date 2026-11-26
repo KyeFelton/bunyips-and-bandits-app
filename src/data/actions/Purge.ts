@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Purge: Action = {
   name: "Purge",
   description:
-    "You unleash a wave of psychic energy that stuns all nearby foes.",
+    "Unleash a wave of psychic energy that stuns all nearby foes.",
   skillType: SkillType.Psychic,
   range: Range.Self,
   areaOfEffect: AreaOfEffect.Near,

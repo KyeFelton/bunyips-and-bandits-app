@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const PunchStrong: Action = {
   name: "Punch",
   description:
-    "You strike your opponent with your fists. Deal 2 {{damage:force}} damage.",
+    "Deal 2 {{damage:force}} damage.",
   skillType: SkillType.Strength,
   range: Range.Close,
   areaOfEffect: AreaOfEffect.SingleTarget,
