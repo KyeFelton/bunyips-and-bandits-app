@@ -205,16 +205,10 @@ export const traitsAtom = atom((get) =>
 
 // Effects atom
 export const effectsAtom = atom((get) => {
-  const kin = get(kinAtom);
   const items = get(characterItemsAtom);
   const conditions = get(conditionsAtom);
   const traits = get(traitsAtom);
   const effects: OngoingEffect[] = [];
-
-  // Collect effects from ancestry
-  if (kin.ancestry.effects) {
-    effects.push(...kin.ancestry.effects);
-  }
 
   // Collect effects from traits
   traits.forEach((trait) => {
