@@ -13,7 +13,7 @@ import { WikiContent } from "../../models/wikiContent";
 // import Continents from "./setting/continents";
 // import Cultures from "./setting/cultures";
 // import Fauna from "./setting/fauna";
-import Kin from "./rules/kin";
+import Kin from "./setting/kin";
 
 export type HandbookPage = {
   kind: "page";
@@ -60,7 +60,6 @@ export const HANDBOOK_SECTIONS: HandbookSection[] = [
         label: "Characters",
         component: Characters,
       },
-      { kind: "subsection", id: "kin", label: "Kin", pages: Kin },
       {
         kind: "page",
         id: "checks",
@@ -101,6 +100,7 @@ export const HANDBOOK_SECTIONS: HandbookSection[] = [
       //   label: "Languages",
       //   component: Languages,
       // },
+      { kind: "subsection", id: "kin", label: "Kin", pages: Kin },
       { kind: "page", id: "magic", label: "Magic", component: Magic },
       { kind: "page", id: "religion", label: "Religions", component: Religion },
     ],

@@ -16,7 +16,7 @@ import {
   getHandbookSubsectionPageRoute,
 } from "../../../routes";
 import { AllSkillProgressions } from "../../../data/skillProgressions";
-import KinArticles from "./kin";
+import KinArticles from "../setting/kin";
 import { AllBackgrounds } from "../../../data/backgrounds";
 import { Background } from "../../../models/backgrounds";
 import { BackgroundIcon } from "../../../components/icons/BackgroundIcon";

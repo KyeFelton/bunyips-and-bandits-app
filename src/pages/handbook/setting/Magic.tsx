@@ -22,8 +22,8 @@ const main = (
     </p>
     <p>
       A creature's actions during their life has no bearing on their spirit's
-      wellbeing in the afterlife. There is no heaven or hell, instead there is
-      the Spirit Realm where all spirits reside. Spirits in this realm can
+      wellbeing in the afterlife (i.e. is no heaven or hell). Instead all spirits in the afterlife exist in
+      the Spirit Realm. Spirits in this realm can
       observe events in the physical world. Some may interact with the living by
       influencing their dreams and instincts.
     </p>
@@ -55,7 +55,7 @@ const main = (
       whilst shattering the stone can teleport them several kilometres. The
       nautical direction which they teleport to depends on the type of mineral.
       Some minerals only teleport north, others east, and so on, whilst others
-      teleport in a random direction. Stones will never teleport below ground.
+      teleport in a random direction. Stones never teleport below ground.
     </p>
     <h2>Branches of Magic</h2>
     <p>
