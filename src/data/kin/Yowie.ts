@@ -14,7 +14,7 @@ export const Yowie: Kin = {
   species: Giant,
   name: "Yowie",
   description:
-    "Yowies are a giant kin found in the highlands of Downunda. They are large, fur-covered humanoids with features resembling marsupials.",
+    "Furry giants from the highlands of Downunda who prefer a life in solitude among nature and are easily disgruntled by intruders.",
   imageSrc,
   size: CreatureSize.Large,
   body: 10,

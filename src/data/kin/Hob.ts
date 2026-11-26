@@ -15,7 +15,7 @@ export const Hob: Kin = {
   species: Goblin,
   name: "Hob",
   description:
-    "Hobs are a goblin kin with ancestral ties to Engloria. They are slightly shorter than humans, with a stocky build, coarse body hair, and facial features often likened to bats, including wide-set eyes, flat nose and pointed ears.",
+    "Hard-working goblins native to Engloria who are both friendly and loyal if you stay on their good side, and most comfortable in a rural homestead.",
   imageSrc,
   size: CreatureSize.Small,
   body: 6,

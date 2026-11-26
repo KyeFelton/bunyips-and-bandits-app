@@ -14,7 +14,7 @@ export const Troll: Kin = {
   species: Giant,
   name: "Troll",
   description:
-    "Trolls are a giant kin native to the swamps and mountains of Engloria. They are large humanoids with broad noses, heavy brows, mossy hair, and enormous hands and feet.",
+    "Lichen-covered giants native to the swamps and mountains of Engloria, known for their trickery, rotten stench and love for human meat.",
   imageSrc,
   size: CreatureSize.Large,
   body: 10,

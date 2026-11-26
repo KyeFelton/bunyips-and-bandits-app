@@ -14,7 +14,7 @@ export const Gnome: Kin = {
   species: Delver,
   name: "Gnome",
   description:
-    "Gnomes are delvers originating from the underground regions of Engloria. They are small in stature and are recognised by their sky-blue skin, white hair, and glowing yellow eyes.",
+    "Small folk from Engloria that live in underground towns cultivating mushrooms and snails, and love big hats.",
   imageSrc,
   size: CreatureSize.Small,
   body: 4,

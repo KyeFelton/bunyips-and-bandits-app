@@ -15,7 +15,7 @@ export const Dharrigal: Kin = {
   species: Human,
   name: "Dharrigal",
   description:
-    "Humans of Downunda are diverse in culture, with many tracing their lineage to the Dharrigal peoples who have inhabited these lands for countless generations.",
+    "Humans with strong ancestral and cultural ties to the lands of Downunda.",
   imageSrc,
   size: CreatureSize.Medium,
   body: 6,

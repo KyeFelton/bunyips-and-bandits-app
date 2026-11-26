@@ -14,7 +14,7 @@ export const Joonyar: Kin = {
   species: Delver,
   name: "Joonyar",
   description:
-    "The Joonyar are a delver kin that live in the underground regions of Downunda. They are small humanoids with skin in shades of eucalyptus, brown hair, and glowing orange eyes that provide illumination in low-light environments.",
+    "Mysterious folk that hide behind shell masks and survive in the radioactive, underground lakes of Downunda.",
   imageSrc,
   size: CreatureSize.Small,
   body: 4,

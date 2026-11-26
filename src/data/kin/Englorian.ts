@@ -15,7 +15,7 @@ export const Englorian: Kin = {
   species: Human,
   name: "Englorian",
   description:
-    "Englorians descend from human settlers who originated in Engloria.",
+    "Human settlers whose ancestors originate from Engloria but have sought a new life in Downunda.",
   imageSrc,
   size: CreatureSize.Medium,
   body: 6,

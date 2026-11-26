@@ -14,7 +14,7 @@ export const DropBear: Kin = {
   species: Goblin,
   name: "Drop Bear",
   description:
-    "Drop Bears are a koala-like, goblin kin native to the forests of Downunda. They possess stocky, hunched bodies, with strong arms suited for climbing and wrestling.",
+    "Koala-like goblins notorious for building treetop villages and hunting wanderers from the forest canopy above in Downunda.",
   imageSrc,
   size: CreatureSize.Small,
   body: 6,

@@ -14,7 +14,7 @@ export const Skerrig: Kin = {
   species: Avian,
   name: "Skerrig",
   description:
-    "The Skerrig are an avian kin native to the coasts and rivers of Engloria and Downunda. Their plumage varies widely, often resembling seabirds such as gulls and cormorants.",
+    "Proud avians found along the coasts and waterways of Engloria and Downunda with strong maritime traditions and comradry.",
   imageSrc,
   size: CreatureSize.Medium,
   body: 5,

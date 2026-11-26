@@ -14,7 +14,7 @@ export const Birim: Kin = {
   species: Reptilian,
   name: "Birim",
   description:
-    "The Birim are a reptilian kin originating from the deserts of Downunda. They are distinguished by their tall and slender physique, with features resembling goannas.",
+    "Elusive reptiles that shelter in caves by day and wander the deserts of Downunda by night. Though rarely seen by outsiders, they are often perceived as protectors or bad fortune by the superstitious.",
   imageSrc,
   size: CreatureSize.Large,
   body: 6,
