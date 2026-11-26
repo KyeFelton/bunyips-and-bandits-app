@@ -24,7 +24,7 @@ const content = (
     <p>
       Yowie settlements are built from stone and situated in remote, elevated
       regions. Their homes are sturdy structures designed to withstand cold
-      winds and heavy snow. Many Yowies live in small family units, though some
+      winds and heavy snow. Many yowies live in small family units, though some
       communities maintain larger mountain villages connected by narrow passes.
     </p>
     <p>
