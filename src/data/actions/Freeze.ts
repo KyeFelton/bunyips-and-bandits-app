@@ -3,11 +3,11 @@ import { Range } from "../../enums/Range";
 import { SkillType } from "../../enums/SkillType";
 import { Action } from "../../models/actions";
 
-export const Taser: Action = {
-  name: "Taser",
+export const Freeze: Action = {
+  name: "Freeze",
   description:
-    "Deal 1 {{damage:electric}} damage. Your opponent is stunned.",
-  skillType: SkillType.Electric,
+    "Touch a body of water to absorb its heat and freeze it. If the body of water is large, only the surface freezes.",
+  skillType: SkillType.Pyro,
   range: Range.Close,
   areaOfEffect: AreaOfEffect.SingleTarget,
   staminaCost: 1,

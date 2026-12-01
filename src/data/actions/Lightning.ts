@@ -5,9 +5,9 @@ import { Action } from "../../models/actions";
 
 export const Lightning: Action = {
   name: "Lightning",
-  description: "Deal 5 {{damage:electric}} damage. Your opponent is stunned.",
+  description: "Deal 8 {{damage:electric}} damage. Your opponent is stunned.",
   skillType: SkillType.Electric,
   range: Range.Near,
   areaOfEffect: AreaOfEffect.SingleTarget,
-  staminaCost: 4,
+  staminaCost: 6,
 };

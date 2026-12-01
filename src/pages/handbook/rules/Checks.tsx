@@ -263,7 +263,11 @@ const main = (
       most once per rest, so subsequent critical successes before resting
       do not increase the skill level.
     </p>
-
+    <p>
+      Once per day, if there is a skill that you want to improve but haven't had the
+      opportunity to perform a skill check, you can spend 1hr in-game practicing that skill.
+      Roll a check for that skill. If you roll a critical success, level up that skill.
+    </p>
     <h2>Luck</h2>
     <p>
       Some events come to down to pure randomness with no skill involved. Does

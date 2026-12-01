@@ -13,7 +13,7 @@ export const Traveller: Background = {
       level: 5
     },
     {
-      skill: SkillType.Agility,
+      skill: SkillType.Psychology,
       level: 3
     }
   ],

@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Stench: Action = {
   name: "Stench",
   description:
-    "A horrendous stench radiates from your body. Nearby creatures lose {{sense:smell}} for one round and are stunned.",
+    "A horrendous stench radiates from your body. Nearby creatures are stunned and lose {{sense:smell}} for one round.",
   skillType: SkillType.Biotic,
   range: Range.Self,
   areaOfEffect: AreaOfEffect.Near,

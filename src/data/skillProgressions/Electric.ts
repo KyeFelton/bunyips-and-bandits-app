@@ -1,13 +1,14 @@
 import { SkillType } from "../../enums/SkillType";
 import { SkillProgression } from "../../models/skillProgression";
 import {
-  Taser,
+  Zap,
   ElectricCharge,
   Attract,
   Levitate,
   Electrocute,
   Lightning,
   Discharge,
+  MagneticTelekinesis,
 } from "../actions";
 import { ElectricResistance, LightningRod, StaticSkin } from "../traits";
 
@@ -16,32 +17,32 @@ export const ElectricProgression: SkillProgression = {
   unlockables: [
     {
       level: 1,
-      actions: [Taser],
+      actions: [Zap, Attract],
       traits: [],
     },
     {
       level: 2,
-      actions: [Attract],
-      traits: [],
-    },
-    {
-      level: 3,
       actions: [],
       traits: [ElectricResistance],
     },
     {
+      level: 3,
+      actions: [MagneticTelekinesis],
+      traits: [],
+    },
+    {
       level: 4,
-      actions: [Lightning],
+      actions: [Electrocute],
       traits: [],
     },
     {
       level: 5,
-      actions: [ElectricCharge],
+      actions: [Levitate],
       traits: [],
     },
     {
       level: 6,
-      actions: [Levitate],
+      actions: [ElectricCharge],
       traits: [],
     },
     {
@@ -51,7 +52,7 @@ export const ElectricProgression: SkillProgression = {
     },
     {
       level: 8,
-      actions: [Discharge],
+      actions: [Lightning],
       traits: [],
     },
     {
@@ -61,7 +62,7 @@ export const ElectricProgression: SkillProgression = {
     },
     {
       level: 10,
-      actions: [Electrocute],
+      actions: [Discharge],
       traits: [],
     },
   ],

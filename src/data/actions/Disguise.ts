@@ -6,9 +6,10 @@ import { Action } from "../../models/actions";
 export const Disguise: Action = {
   name: "Disguise",
   description:
-    "Manipulate the light reflected off a target to alter their appearance. The illusion lasts until your next turn.",
+    "Manipulate the light reflected off a target to alter their appearance.",
   skillType: SkillType.Radiant,
   range: Range.Near,
   areaOfEffect: AreaOfEffect.SingleTarget,
   staminaCost: 0,
+  duration: "1 round",
 };

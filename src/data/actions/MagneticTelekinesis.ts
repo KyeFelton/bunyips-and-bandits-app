@@ -3,12 +3,12 @@ import { Range } from "../../enums/Range";
 import { SkillType } from "../../enums/SkillType";
 import { Action } from "../../models/actions";
 
-export const Mimic: Action = {
-  name: "Mimic",
+export const MagneticTelekinesis: Action = {
+  name: "Magnetic telekinesis",
   description:
-    "Change your voice to perfectly mimic that of another person, creature or object.",
-  skillType: SkillType.Sonic,
-  range: Range.Self,
+    "Magically suspend, move and/or throw a small metal object in the air.",
+  skillType: SkillType.Electric,
+  range: Range.Near,
   areaOfEffect: AreaOfEffect.SingleTarget,
-  staminaCost: 0,
+  staminaCost: 1,
 };

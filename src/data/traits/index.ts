@@ -55,6 +55,12 @@ import { Monk } from "./Monk";
 import { Performer } from "./Performer";
 import { Soldier } from "./Soldier";
 import { Spy } from "./Spy";
+import { Pheromones } from "./Phermones";
+import { Barometer } from "./Barometer";
+import { IronEars } from "./IronEars";
+import { Mimicry } from "./Mimicry";
+import { Ultrasound } from "./Ultrasound";
+import { Echolocation } from "./Echolocation";
 
 export {
   Ablaze,
@@ -114,4 +120,10 @@ export {
   Performer,
   Soldier,
   Spy,
+  Pheromones,
+  Barometer,
+  IronEars,
+  Mimicry,
+  Echolocation,
+  Ultrasound,
 };

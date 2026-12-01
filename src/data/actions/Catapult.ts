@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Catapult: Action = {
   name: "Catapult",
   description:
-    "Throw a large sized or smaller creature to a near location. If done forcefully, they take 3 {{damage:force}} damage from the impact.",
+    "Suspend, move or throw a large sized or smaller creature or object to a near location. If done forcefully, they take 3 {{damage:force}} damage from the impact.",
   skillType: SkillType.Kinetic,
   range: Range.Near,
   areaOfEffect: AreaOfEffect.SingleTarget,

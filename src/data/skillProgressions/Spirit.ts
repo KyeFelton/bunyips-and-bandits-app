@@ -2,7 +2,7 @@ import { SkillType } from "../../enums/SkillType";
 import { SkillProgression } from "../../models/skillProgression";
 import {
   GuardianAngel,
-  Revenge,
+  Avenge,
   SummonBeast,
   SpectralHands,
   SummonHorde,
@@ -11,6 +11,7 @@ import {
   GraspOfDeath,
   Commune,
   SpiritLink,
+  SpiritProjection,
 } from "../actions";
 import { ParanormalSense } from "../traits";
 
@@ -19,37 +20,37 @@ export const SpiritProgression: SkillProgression = {
   unlockables: [
     {
       level: 1,
-      actions: [],
+      actions: [Commune],
       traits: [ParanormalSense],
     },
     {
       level: 2,
-      actions: [Commune],
-      traits: [],
-    },
-    {
-      level: 3,
-      actions: [SummonBeast],
-      traits: [],
-    },
-    {
-      level: 4,
-      actions: [GuardianAngel],
-      traits: [],
-    },
-    {
-      level: 5,
       actions: [SpectralHands],
       traits: [],
     },
     {
-      level: 6,
+      level: 3,
+      actions: [GuardianAngel],
+      traits: [],
+    },
+    {
+      level: 4,
       actions: [SpiritLink],
       traits: [],
     },
     {
+      level: 5,
+      actions: [SummonBeast],
+      traits: [],
+    },
+    {
+      level: 6,
+      actions: [SpiritProjection],
+      traits: [],
+    },
+    {
       level: 7,
-      actions: [Revenge],
+      actions: [Avenge],
       traits: [],
     },
     {

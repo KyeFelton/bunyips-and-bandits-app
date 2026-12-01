@@ -6,9 +6,9 @@ import { Action } from "../../models/actions";
 export const Attract: Action = {
   name: "Attract",
   description:
-    "Nearby, unsecured steel objects are pulled towards you.",
+    "Nearby, unsecured, small steel objects are pulled towards you.",
   skillType: SkillType.Electric,
   range: Range.Self,
   areaOfEffect: AreaOfEffect.Near,
-  staminaCost: 2,
+  staminaCost: 1,
 };

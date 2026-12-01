@@ -9,30 +9,31 @@ import {
   Invisibility,
   MirrorDome,
   SolarFlare,
+  RealityWarp,
 } from "../actions";
-import { Photosynthetic, RadiantAura } from "../traits";
+import { InfraredSight, Photosynthetic, RadiantAura } from "../traits";
 
 export const RadiantProgression: SkillProgression = {
   skill: SkillType.Radiant,
   unlockables: [
     {
       level: 1,
-      actions: [GlowingOrb],
+      actions: [GlowingOrb, BlindingFlash],
       traits: [],
     },
     {
       level: 2,
-      actions: [BlindingFlash],
-      traits: [],
+      actions: [Disguise],
+      traits: [InfraredSight],
     },
     {
       level: 3,
-      actions: [Disguise],
+      actions: [HeatRay],
       traits: [],
     },
     {
       level: 4,
-      actions: [HeatRay],
+      actions: [MirrorDome],
       traits: [],
     },
     {
@@ -52,17 +53,17 @@ export const RadiantProgression: SkillProgression = {
     },
     {
       level: 8,
+      actions: [SolarFlare],
+      traits: [],
+    },
+    {
+      level: 9,
       actions: [],
       traits: [RadiantAura],
     },
     {
-      level: 9,
-      actions: [MirrorDome],
-      traits: [],
-    },
-    {
       level: 10,
-      actions: [SolarFlare],
+      actions: [RealityWarp],
       traits: [],
     },
   ],

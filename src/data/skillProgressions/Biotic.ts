@@ -1,7 +1,7 @@
 import { SkillType } from "../../enums/SkillType";
 import { SkillProgression } from "../../models/skillProgression";
 import {
-  PoisonSpray,
+  NoxiousBreath,
   Stench,
   DeathCloud,
   Regenerate,
@@ -10,34 +10,34 @@ import {
   Absorb,
   Burst,
 } from "../actions";
-import { ToxicResistance, Poisonous, ThickSkin } from "../traits";
+import { ToxicResistance, Poisonous, ThickSkin, Pheromones } from "../traits";
 
 export const BioticProgression: SkillProgression = {
   skill: SkillType.Biotic,
   unlockables: [
     {
       level: 1,
+      actions: [Stench],
+      traits: [Pheromones],
+    },
+    {
+      level: 2,
       actions: [Regenerate],
       traits: [],
     },
     {
-      level: 2,
-      actions: [Stench],
-      traits: [],
-    },
-    {
       level: 3,
-      actions: [],
-      traits: [ToxicResistance],
-    },
-    {
-      level: 4,
       actions: [Mutate],
       traits: [],
     },
     {
+      level: 4,
+      actions: [],
+      traits: [ToxicResistance],
+    },
+    {
       level: 5,
-      actions: [PoisonSpray],
+      actions: [NoxiousBreath],
       traits: [],
     },
     {

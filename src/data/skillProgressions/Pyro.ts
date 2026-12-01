@@ -7,6 +7,7 @@ import {
   Fireworks,
   Inferno,
   Incinerate,
+  Freeze,
 } from "../actions";
 import { InfraredSight, FriendlyFire, FireResistance, Ablaze } from "../traits";
 
@@ -16,12 +17,12 @@ export const PyroProgression: SkillProgression = {
     {
       level: 1,
       actions: [Heat],
-      traits: [],
+      traits: [InfraredSight],
     },
     {
       level: 2,
       actions: [],
-      traits: [InfraredSight],
+      traits: [FireResistance],
     },
     {
       level: 3,
@@ -35,12 +36,12 @@ export const PyroProgression: SkillProgression = {
     },
     {
       level: 5,
-      actions: [],
-      traits: [FireResistance],
+      actions: [Fireworks],
+      traits: [],
     },
     {
       level: 6,
-      actions: [Fireworks],
+      actions: [Freeze],
       traits: [],
     },
     {

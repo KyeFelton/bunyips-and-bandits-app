@@ -1,4 +1,5 @@
-import { Callout, WikiPage } from "../../../components/WikiPage";
+import { RichDescription } from "../../../components/RichDescription";
+import { WikiPage } from "../../../components/WikiPage";
 import dropbearImage from "../../../images/handbook/drop bear.png";
 import { getHandbookPageRoute } from "../../../routes";
 import { Link } from "react-router-dom";
@@ -54,7 +55,7 @@ const main = (
     </p>
     <p>
       To maintain the action, you must focus. While focusing, you can't perform
-      any other actions. If you do, or if you lose all your health, you lose
+      any other actions or reactions. If you do, or if you lose all your health, you lose
       focus and the effect ends immediately.
     </p>
     <h2>Range and Area of Effect</h2>
@@ -127,7 +128,8 @@ const main = (
     <h2>Fire</h2>
     <p>
       Flammable objects and creatures can catch fire. Whilst on fire, you take
-      one fire damage at the start of your turn. You can spend an action to
+      <RichDescription text={" 1 {{damage:fire}} damage "} />
+      for each turn you have been on fire at the start of your turn. You can spend an action to
       douse the flames and remove the infliction. If you have fire armour, you
       cannot catch fire.
     </p>

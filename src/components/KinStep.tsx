@@ -45,7 +45,7 @@ export const KinStep = () => {
       setCurrentBody(kinOption.body);
       setCurrentMind(kinOption.mind);
       setCurrentStamina(kinOption.stamina);
-      setLanguages(kinOption.ancestry.languages);
+      setLanguages(kinOption.languages);
       setKin(kinOption);
     },
     [setCurrentBody, setCurrentMind, setCurrentStamina, setLanguages, setKin],

@@ -7,27 +7,28 @@ import {
   Cyclone,
   Catapult,
   Tornado,
-  Torrent,
+  TidalWave,
 } from "../actions";
-import { Boomerang, Telekinetic, WindShield } from "../traits";
+import { Rifle } from "../actions/Rifle";
+import { Barometer, Boomerang, Telekinetic, WindShield } from "../traits";
 
 export const KineticProgression: SkillProgression = {
   skill: SkillType.Kinetic,
   unlockables: [
     {
       level: 1,
-      actions: [Telekinesis],
+      actions: [Telekinesis, Gust],
       traits: [],
     },
     {
       level: 2,
-      actions: [Gust],
-      traits: [],
+      actions: [],
+      traits: [Barometer, Boomerang],
     },
     {
       level: 3,
-      actions: [],
-      traits: [Boomerang],
+      actions: [Rifle],
+      traits: [],
     },
     {
       level: 4,
@@ -51,7 +52,7 @@ export const KineticProgression: SkillProgression = {
     },
     {
       level: 8,
-      actions: [Torrent],
+      actions: [TidalWave],
       traits: [],
     },
     {

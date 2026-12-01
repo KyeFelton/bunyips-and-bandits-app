@@ -11,4 +11,5 @@ export const SpectralHands: Action = {
   range: Range.Near,
   areaOfEffect: AreaOfEffect.SingleTarget,
   staminaCost: 1,
+  duration: "1 round"
 };

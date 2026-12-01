@@ -192,7 +192,7 @@ function KinCards({ kin }: { kin: WikiContent[] }) {
       {kin.map((item) => (
         <Link
           key={item.id}
-          to={getHandbookSubsectionPageRoute("rules", "kin", item.id)}
+          to={getHandbookSubsectionPageRoute("setting", "kin", item.id)}
           className="block"
         >
           <Card className="transition-all duration-200 border-2 border-muted hover:border-primary/50 hover:shadow-lg cursor-pointer ">

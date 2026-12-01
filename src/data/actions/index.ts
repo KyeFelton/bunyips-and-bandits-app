@@ -29,10 +29,10 @@ import { Invisibility } from "./Invisibility";
 import { Levitate } from "./Levitate";
 import { Lightning } from "./Lightning";
 import { MirrorDome } from "./MirrorDome";
-import { PoisonSpray } from "./PoisonSpray";
+import { NoxiousBreath } from "./PoisonSpray";
 import { Pulverise } from "./Pulverise";
 import { Purge } from "./Purge";
-import { Revenge } from "./Revenge";
+import { Avenge } from "./Avenge";
 import { Resurrect } from "./Resurrect";
 import { Resuscitate } from "./Resuscitate";
 import { MindRead } from "./MindRead";
@@ -47,9 +47,9 @@ import { SpectralHands } from "./SpectralHands";
 import { Stench } from "./Stench";
 import { SummonBeast } from "./SummonBeast";
 import { SummonHorde } from "./SummonHorde";
-import { Taser } from "./Taser";
+import { Zap } from "./Zap";
 import { Tornado } from "./Tornando";
-import { Torrent } from "./Torrent";
+import { TidalWave } from "./TidalWave";
 import { Vex } from "./Vex";
 import { Message } from "./Message";
 import { Implant } from "./Implant";
@@ -63,13 +63,17 @@ import { Absorb } from "./Absorb";
 import { Burst } from "./Burst";
 import { Telekinesis } from "./Telekinesis";
 import { Amplify } from "./Amplify";
-import { DistantNoise } from "./DistantNoise";
-import { Mimic } from "./Mimic";
+import { FakeNoise } from "./FakeNoise";
 import { Commune } from "./Commune";
 import { SpiritLink } from "./SpiritLink";
 import { PunchStrong } from "./PunchStrong";
 import { Scratch } from "./Scratch";
 import { Aim } from "./Aim";
+import { MagneticTelekinesis } from "./MagneticTelekinesis";
+import { RealityWarp } from "./RealityWarp";
+import { SpiritProjection } from "./SpiritProjection";
+import { Freeze } from "./Freeze";
+import { Earthquake } from "./Earthquake";
 
 export {
   Meditate,
@@ -104,12 +108,13 @@ export {
   Invisibility,
   Levitate,
   Lightning,
+  MagneticTelekinesis,
   MindRead,
   MirrorDome,
-  PoisonSpray,
+  NoxiousBreath,
   Pulverise,
   Purge,
-  Revenge,
+  Avenge,
   Resurrect,
   Message,
   Resuscitate,
@@ -124,9 +129,9 @@ export {
   Stench,
   SummonBeast,
   SummonHorde,
-  Taser,
+  Zap,
   Tornado,
-  Torrent,
+  TidalWave,
   Vex,
   Pandemonium,
   Implant,
@@ -137,11 +142,14 @@ export {
   Burst,
   Telekinesis,
   Amplify,
-  DistantNoise,
-  Mimic,
+  FakeNoise,
   Commune,
   SpiritLink,
   Scratch,
   PunchStrong,
   Aim,
+  RealityWarp,
+  SpiritProjection,
+  Freeze,
+  Earthquake
 };

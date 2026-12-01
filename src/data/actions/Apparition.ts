@@ -6,9 +6,10 @@ import { Action } from "../../models/actions";
 export const Apparition: Action = {
   name: "Apparition",
   description:
-    "Fabricate an image of a creature or object of a large size or smaller. The image appears real to all creatures, however physical interaction reveals that it is just an illusion. The illusion lasts until your next turn.",
+    "Fabricate an image of a creature or object of a large size or smaller. The image appears real to all creatures, however physical interaction reveals that it is just an illusion.",
   skillType: SkillType.Radiant,
   range: Range.Near,
   areaOfEffect: AreaOfEffect.SingleTarget,
   staminaCost: 1,
+  duration: "1 round"
 };

@@ -2,15 +2,15 @@ import { SkillType } from "../../enums/SkillType";
 import { SkillProgression } from "../../models/skillProgression";
 import {
   Amplify,
-  Mimic,
   Shriek,
   Silence,
-  DistantNoise,
+  FakeNoise,
   SonicBoom,
   SonicCharge,
   Pulverise,
+  Earthquake,
 } from "../actions";
-import { TremorHearing, Rockstar } from "../traits";
+import { TremorHearing, Rockstar, IronEars, Mimicry, Ultrasound, Echolocation } from "../traits";
 
 export const SonicProgression: SkillProgression = {
   skill: SkillType.Sonic,
@@ -18,21 +18,21 @@ export const SonicProgression: SkillProgression = {
     {
       level: 1,
       actions: [Amplify],
-      traits: [],
-    },
-    {
-      level: 2,
-      actions: [],
       traits: [TremorHearing],
     },
     {
+      level: 2,
+      actions: [Shriek],
+      traits: [Mimicry],
+    },
+    {
       level: 3,
-      actions: [Mimic],
-      traits: [],
+      actions: [],
+      traits: [Echolocation, Ultrasound],
     },
     {
       level: 4,
-      actions: [Shriek],
+      actions: [FakeNoise],
       traits: [],
     },
     {
@@ -42,17 +42,17 @@ export const SonicProgression: SkillProgression = {
     },
     {
       level: 6,
-      actions: [DistantNoise],
-      traits: [],
-    },
-    {
-      level: 7,
       actions: [SonicBoom],
       traits: [],
     },
     {
+      level: 7,
+      actions: [],
+      traits: [IronEars],
+    },
+    {
       level: 8,
-      actions: [SonicCharge],
+      actions: [Earthquake],
       traits: [],
     },
     {

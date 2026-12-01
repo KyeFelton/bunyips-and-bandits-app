@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Vex: Action = {
   name: "Vex",
   description:
-    "Overwhelm the mind of a near creature to perceive an illusion. They hallucinate for one turn. Describe the illusion that they perceive to the GM.",
+    "Overwhelm the mind of a near creature to perceive an illusion. They hallucinate for one turn. Describe the illusion to the GM.",
   skillType: SkillType.Psychic,
   range: Range.Near,
   areaOfEffect: AreaOfEffect.SingleTarget,

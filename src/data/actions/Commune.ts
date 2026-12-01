@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Commune: Action = {
   name: "Commune",
   description:
-    "Touch a corpse and open communication with its spirit. The creature must have died within the last 100 years. Costs 1 stamina per minute of communion.",
+    "Touch a corpse and open communication with its spirit. The creature must have died within the last 100 years.",
   skillType: SkillType.Spirit,
   range: Range.Close,
   areaOfEffect: AreaOfEffect.SingleTarget,

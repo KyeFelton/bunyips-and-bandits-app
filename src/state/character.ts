@@ -439,8 +439,8 @@ export const skillRollValuesAtom = atom((get) => {
   Object.values(Skills).forEach((skill) => {
     const level = skillLevels[skill.type] || 0;
     const weakHealth =
-      (skill.form === SkillForm.Physical && body.current <= 1) ||
-      (skill.form === SkillForm.Mental && mind.current <= 1);
+      (skill.form === SkillForm.Physical && body.current < 1) ||
+      (skill.form === SkillForm.Mental && mind.current < 1);
     rollValues[skill.type] = {
       dice: weakHealth ? 0 : getDiceForLevel(level),
       modifier: skillModifiers[skill.type] || 0,

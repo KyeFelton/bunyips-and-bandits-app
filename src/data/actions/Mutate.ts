@@ -6,7 +6,7 @@ import { Action } from "../../models/actions";
 export const Mutate: Action = {
   name: "Mutate",
   description:
-    "Mutate your body into the form of an anatomically similar species of your size. You choose the appearance of your new form. Modify your base stats according to the species you've mutated into.",
+    "Permanently change your physical appearance and voice to mimic another person of the same size and basic limb layout.",
   range: Range.Self,
   areaOfEffect: AreaOfEffect.SingleTarget,
   staminaCost: 2,
