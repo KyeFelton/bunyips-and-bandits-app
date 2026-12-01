@@ -16,7 +16,7 @@ import { InventoryStack, Item } from "./../models/items";
 import { ItemType } from "./../enums/ItemType";
 import { ItemLocation } from "./../enums/ItemLocation";
 import { cn } from "./../utils/cn";
-import { ACCESSORY_INDICES, ARMOUR_INDEX, CLOTHES_INDEX, isHoldableItem, isWearableItem } from "./../utils/items";
+import { ACCESSORY_INDICES, ARMOUR_INDEX, CLOTHES_INDEX, isWearableItem } from "./../utils/items";
 import { pascalToSentence } from "./../utils/capitalize";
 import { BackgroundIcon } from "./icons/BackgroundIcon";
 import { SkillIcon } from "./icons/SkillIcon";
@@ -193,17 +193,17 @@ export const BackgroundStep = () => {
     <div className="space-y-6">
       {/* Background Carousel */}
       <div className="relative px-16">
-        <div className="h-[220px] lg:h-[280px] flex items-center">
+        <div className="flex h-[220px] items-center lg:h-[280px]">
           <Carousel
             opts={{ align: "center", loop: true }}
             setApi={setApi}
-            className="w-full max-w-[700px] mx-auto"
+            className="mx-auto w-full max-w-[700px] xl:max-w-none"
           >
             <CarouselContent>
               {backgroundsArray.map((backgroundItem) => (
                 <CarouselItem
                   key={backgroundItem.name}
-                  className="basis-3/4 sm:basis-1/2 md:basis-1/3 cursor-pointer flex justify-center items-center"
+                  className="flex basis-3/4 cursor-pointer items-center justify-center sm:basis-1/2 md:basis-1/3 xl:basis-1/4"
                   onClick={() => {
                     const idx = backgroundsArray.findIndex(
                       (b) => b.name === backgroundItem.name,
@@ -253,71 +253,80 @@ export const BackgroundStep = () => {
         </div>
       </div>
 
-      {/* Background Description */}
       {backgroundData && (
-        <div className="p-4 bg-primary/10 rounded-lg mt-4">
-          <h4 className="font-semibold text-lg mb-2">{backgroundData.name}</h4>
-          <p className="text-sm text-muted-foreground">
-            {backgroundData.description}
-          </p>
-        </div>
-      )}
-
-      {/* Background Details */}
-      {backgroundData && (
-        <div className="space-y-6 pt-6 border-t border-muted-foreground/20">
-          {/* Starting Skill Levels */}
-          <div>
-            <h3 className="font-semibold mb-4 flex items-center gap-2">
-              <GraduationCap className="h-5 w-5" />
-              Expertise
-            </h3>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-              {backgroundData.startingSkillLevels.length === 0 && (
+        <>
+          <div className="grid gap-4 lg:grid-cols-2">
+            <div className="space-y-4">
+              {/* Background Description */}
+              <div className="rounded-lg bg-primary/10 p-3 h-full">
+                <h4 className="mb-2 text-lg font-semibold">
+                  {backgroundData.name}
+                </h4>
                 <p className="text-sm text-muted-foreground">
-                  No expertise skills
+                  {backgroundData.description}
                 </p>
-              )}
-              {backgroundData.startingSkillLevels.map((skillLevel) => (
-                <div key={skillLevel.skill} className="flex items-center gap-2">
-                  <SkillIcon type={skillLevel.skill as SkillType} />
-                  <div>
-                    <div className="text-sm font-medium">{skillLevel.skill}</div>
-                    <div>Level {skillLevel.level}</div>
-                  </div>
-                </div>
-              ))}
+              </div>
             </div>
-          </div>
-          {/* Traits */}
-          <div className="space-y-4 pt-6 border-t border-muted-foreground/20">
-            <h3 className="font-semibold mb-4 flex items-center gap-2">
-              <Star className="h-5 w-5" />
-              Trait
-            </h3>
-            <div className="space-y-3">
-              {backgroundData.traits.length === 0 && (
-                <p className="text-sm text-muted-foreground">No traits</p>
-              )}
-              {backgroundData.traits.map((trait, index) => (
-                <div key={index}>
-                  <p className="text-sm text-muted-foreground">
-                    <RichDescription text={trait.description} />
-                  </p>
+
+            <div className="space-y-4 lg:pl-4">
+              {/* Starting Skill Levels */}
+              <section>
+                <h3 className="mb-3 flex items-center gap-2 font-semibold">
+                  <GraduationCap className="h-5 w-5" />
+                  Expertise
+                </h3>
+                <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+                  {backgroundData.startingSkillLevels.length === 0 && (
+                    <p className="text-sm text-muted-foreground">
+                      No expertise skills
+                    </p>
+                  )}
+                  {backgroundData.startingSkillLevels.map((skillLevel) => (
+                    <div
+                      key={skillLevel.skill}
+                      className="flex items-center gap-1 text-sm text-muted-foreground"
+                    >
+                      <SkillIcon type={skillLevel.skill as SkillType} />
+                      <span>{skillLevel.skill}:</span>
+                      <span className="text-foreground">
+                        Level {skillLevel.level}
+                      </span>
+                    </div>
+                  ))}
                 </div>
-              ))}
+              </section>
+
+              {/* Traits */}
+              <section className="space-y-3 border-t border-muted-foreground/20 pt-4">
+                <h3 className="flex items-center gap-2 font-semibold">
+                  <Star className="h-5 w-5" />
+                  Trait
+                </h3>
+                <div className="space-y-3">
+                  {backgroundData.traits.length === 0 && (
+                    <p className="text-sm text-muted-foreground">No traits</p>
+                  )}
+                  {backgroundData.traits.map((trait, index) => (
+                    <div key={index}>
+                      <p className="text-sm text-muted-foreground">
+                        <RichDescription text={trait.description} />
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </section>
             </div>
           </div>
           {/* Starting Items */}
-          <div className="space-y-4 pt-6 border-t border-muted-foreground/20">
-            <h3 className="font-semibold flex items-center gap-2">
+          <section className="space-y-3 border-t border-muted-foreground/20 pt-4 lg:border-none lg:pt-0">
+            <h3 className="flex items-center gap-2 font-semibold">
               <Package className="h-5 w-5" />
               Starting Items
             </h3>
             <p className="text-sm text-muted-foreground">
               Choose your starting gear
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
               {backgroundData.startingItems.map((group) => (
                 <GroupCard
                   key={group.name}
@@ -327,9 +336,8 @@ export const BackgroundStep = () => {
                 />
               ))}
             </div>
-          </div>
-        </div>
-      )}
+          </section>
+        </>)}
     </div>
   );
 };

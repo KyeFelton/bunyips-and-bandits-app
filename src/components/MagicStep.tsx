@@ -82,13 +82,13 @@ export const MagicStep = () => {
               loop: true,
             }}
             setApi={setApi}
-            className="w-full max-w-[700px] mx-auto"
+            className="mx-auto w-full max-w-[700px] xl:max-w-none"
           >
             <CarouselContent>
               {MAGIC_SKILLS.map((skillType) => (
                 <CarouselItem
                   key={skillType}
-                  className="basis-3/4 sm:basis-1/2 md:basis-1/3 cursor-pointer flex justify-center items-center"
+                  className="flex basis-3/4 cursor-pointer items-center justify-center sm:basis-1/2 md:basis-1/3 xl:basis-1/4"
                   onClick={() => {
                     const selectedIndex = MAGIC_SKILLS.indexOf(skillType);
                     if (selectedIndex !== -1) {

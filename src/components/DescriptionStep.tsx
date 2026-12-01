@@ -431,6 +431,21 @@ export const DescriptionStep = () => {
           {/* Languages */}
           <div className="space-y-2">
             <Label htmlFor="languages">Languages</Label>
+            {selectedLanguages.length !== 0 && (
+              <div className="flex flex-wrap gap-2">
+                {selectedLanguages.map((lang) => (
+                  <Badge key={lang} variant="secondary" className="gap-1">
+                    {lang}
+                    <button
+                      onClick={() => handleLanguageRemove(lang)}
+                      className="ml-1 hover:text-destructive"
+                    >
+                      <X className="h-3 w-3" />
+                    </button>
+                  </Badge>
+                ))}
+              </div>
+            )}
             <div className="flex items-center gap-2">
               <Input
                 id="languages"
@@ -448,21 +463,6 @@ export const DescriptionStep = () => {
                 <Plus className="h-4 w-4" />
               </Button>
             </div>
-            {selectedLanguages.length !== 0 && (
-              <div className="flex flex-wrap gap-2 pt-2">
-                {selectedLanguages.map((lang) => (
-                  <Badge key={lang} variant="secondary" className="gap-1">
-                    {lang}
-                    <button
-                      onClick={() => handleLanguageRemove(lang)}
-                      className="ml-1 hover:text-destructive"
-                    >
-                      <X className="h-3 w-3" />
-                    </button>
-                  </Badge>
-                ))}
-              </div>
-            )}
           </div>
         </div>
 

@@ -15,7 +15,7 @@ export const Hob: Kin = {
   name: "Hob",
   languages: ["Englorian"],
   description:
-    "Hard-working goblins native to Engloria who are both friendly and loyal if you stay on their good side, and most comfortable in a rural homestead.",
+    "Friendly goblins native to Engloria who are most comfortable in a cozy home.",
   imageSrc,
   size: CreatureSize.Small,
   body: 6,

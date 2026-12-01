@@ -14,7 +14,7 @@ export const Skerrig: Kin = {
   name: "Skerrig",
   languages: ["Sherrig", "Englorian"],
   description:
-    "Proud avians found along the coasts and waterways of Engloria and Downunda with strong maritime traditions and comradry.",
+    "Proud avians found along the coasts and waterways of Engloria and Downunda with strong maritime traditions and comradery.",
   imageSrc,
   size: CreatureSize.Medium,
   body: 5,

@@ -14,7 +14,7 @@ export const Yowie: Kin = {
   name: "Yowie",
   languages: ["Yowie", "Englorian"],
   description:
-    "Furry giants from the highlands of Downunda who prefer a life in solitude among nature and are easily disgruntled by intruders.",
+    "Solitary giants from the Downunda highlands who are easily disgruntled by intruders.",
   imageSrc,
   size: CreatureSize.Large,
   body: 10,

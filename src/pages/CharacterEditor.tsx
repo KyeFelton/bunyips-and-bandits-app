@@ -14,7 +14,6 @@ import {
   Dialog,
   DialogContent,
   DialogDescription,
-  DialogTitle,
 } from "../components/ui/dialog";
 import { saveFileAtom, focalCharacterIdAtom } from "../state/saveFile";
 import { nameAtom } from "../state/character";
@@ -26,26 +25,22 @@ import { useLoadCharacterFromUrl } from "../hooks/useLoadCharacterFromUrl";
 
 const steps = [
   {
-    title: "Kin",
-    description: "Choose your heritage",
+    title: "Select your kin",
     icon: Fingerprint,
     component: KinStep,
   },
   {
-    title: "Background",
-    description: "Shape your past",
+    title: "Choose your background",
     icon: ScrollText,
     component: BackgroundStep,
   },
   {
-    title: "Magic",
-    description: "Choose your magic",
+    title: "Pick a magic skill",
     icon: Sparkles,
     component: MagicStep,
   },
   {
-    title: "Description",
-    description: "Bring them to life",
+    title: "Describe your character",
     icon: UserRoundPen,
     component: DescriptionStep,
   },
@@ -105,55 +100,37 @@ export const CharacterEditor = () => {
       <DialogContent
         className="flex h-[min(94dvh,900px)] w-[calc(100%-1rem)] max-w-6xl flex-col gap-0 overflow-hidden p-0 sm:rounded-xl"
       >
-        <DialogTitle className="sr-only">Character editor</DialogTitle>
         <DialogDescription className="sr-only">
           Choose your character's kin, background, magic, and description.
         </DialogDescription>
 
         <nav
           aria-label="Character creation steps"
-          className="grid shrink-0 grid-cols-2 gap-2 border-b bg-muted/20 px-4 pb-4 pt-12 sm:grid-cols-4 sm:gap-3 sm:px-8 sm:pb-6 sm:pt-10"
+          className="shrink-0 border-b bg-muted/20 px-4 pb-3 pt-3 sm:px-8 sm:pt-4"
         >
-          {steps.map((step, index) => {
-            const isCurrent = index === currentStep;
-            const StepIcon = step.icon;
-            return (
-              <button
+          <div className="flex items-center justify-between gap-3">
+            <span className="truncate text-xl sm:text-base">
+              <span className="text-muted-foreground">{`Step ${currentStep + 1}: `}</span>
+              <span className="font-semibold">{steps[currentStep].title}</span>
+            </span>
+          </div>
+          <div
+            role="progressbar"
+            aria-label="Character creation progress"
+            aria-valuemin={1}
+            aria-valuemax={steps.length}
+            aria-valuenow={currentStep + 1}
+            className="mt-2 flex gap-1.5 sm:mt-3"
+          >
+            {steps.map((step, index) => (
+              <span
                 key={step.title}
-                type="button"
-                aria-current={isCurrent ? "step" : undefined}
-                onClick={() => setCurrentStep(index)}
-                className={`flex min-h-20 items-center gap-3 rounded-lg border px-3 py-3 text-left transition-colors sm:min-h-24 sm:px-4 ${
-                  isCurrent
-                    ? "border-primary bg-primary text-primary-foreground shadow-sm"
-                    : "border-border bg-background text-foreground hover:border-primary/40 hover:bg-primary/5"
-                }`}
-              >
-                <StepIcon
-                  aria-hidden="true"
-                  className={`h-6 w-6 shrink-0 sm:h-7 sm:w-7 ${
-                    isCurrent
-                      ? "text-primary-foreground"
-                      : "text-primary"
+                aria-hidden="true"
+                className={`h-1 flex-1 rounded-full sm:h-1.5 ${index <= currentStep ? "bg-primary" : "bg-border"
                   }`}
-                />
-                <span className="min-w-0">
-                  <span className="block truncate text-sm font-semibold sm:text-base">
-                    {step.title}
-                  </span>
-                  <span
-                    className={`mt-0.5 block truncate text-xs ${
-                      isCurrent
-                        ? "text-primary-foreground/75"
-                        : "text-muted-foreground"
-                    }`}
-                  >
-                    {step.description}
-                  </span>
-                </span>
-              </button>
-            );
-          })}
+              />
+            ))}
+          </div>
         </nav>
 
         <div

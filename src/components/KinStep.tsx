@@ -81,17 +81,17 @@ export const KinStep = () => {
   }, [api, kin]);
 
   return (
-    <div className="space-y-6">
-      <div className="">
+    <div className="space-y-4 lg:space-y-3">
+      <div>
         <div className="relative px-16">
-          <div className="h-[220px] lg:h-[280px] flex items-center">
+          <div className="flex h-[220px] items-center lg:h-[280px]">
             <Carousel
               opts={{
                 align: "center",
                 loop: true,
               }}
               setApi={setApi}
-              className="w-full max-w-[700px] mx-auto"
+              className="mx-auto w-full max-w-[700px] xl:max-w-none"
             >
               <CarouselContent>
                 {KIN_OPTIONS.map((option, index) => {
@@ -99,7 +99,7 @@ export const KinStep = () => {
                   return (
                     <CarouselItem
                       key={option.name}
-                      className="basis-3/4 sm:basis-1/2 md:basis-1/3 cursor-pointer flex justify-center items-center"
+                      className="flex basis-3/4 cursor-pointer items-center justify-center sm:basis-1/2 md:basis-1/3 xl:basis-1/4"
                       onClick={() => {
                         api?.scrollTo(index);
                         handleKinChange(option);
@@ -141,151 +141,148 @@ export const KinStep = () => {
       </div>
 
       {kin && (
-        <div className="p-4 bg-primary/10 rounded-lg">
-          <h4 className="font-semibold text-lg">{kin.name}</h4>
-          <p className="text-sm text-muted-foreground mb-2">
-            {kin.species.name} <strong>·</strong> {kin.ancestry}
-          </p>
-          <p className="text-sm text-muted-foreground">{kin.description}</p>
-        </div>
-      )}
-
-      {kin && (
-        <div className="space-y-6 pt-6 border-t border-muted-foreground/20">
-          {/* Base Stats */}
-          <div>
-            <h3 className="font-semibold mb-4 flex items-center gap-2">
-              <Heart className="h-5 w-5 text-danger" />
-              Health
-            </h3>
-            <div className="grid sm:grid-cols-3 gap-6">
-              <div className="p-4 bg-danger/10 rounded-lg">
-                <div className="flex items-center justify-between mb-2">
-                  <div className="text-sm font-medium">Body</div>
-                  <div className="text-xl font-semibold">
-                    {kin.body}
-                  </div>
-                </div>
-                <SpeciesHealthBar
-                  value={kin.body}
-                  maxValue={10}
-                  color="danger"
-                />
-              </div>
-              <div className="p-4 bg-good/10 rounded-lg">
-                <div className="flex items-center justify-between mb-2">
-                  <div className="text-sm font-medium">Mind</div>
-                  <div className="text-xl font-semibold">
-                    {kin.mind}
-                  </div>
-                </div>
-                <SpeciesHealthBar
-                  value={kin.mind}
-                  maxValue={10}
-                  color="good"
-                />
-              </div>
-              <div className="p-4 bg-info/10 rounded-lg">
-                <div className="flex items-center justify-between mb-2">
-                  <div className="text-sm font-medium">Stamina</div>
-                  <div className="text-xl font-semibold">
-                    {kin.stamina}
-                  </div>
-                </div>
-                <SpeciesHealthBar
-                  value={kin.stamina}
-                  maxValue={10}
-                  color="info"
-                />
-              </div>
+        <div className="grid gap-4 lg:grid-cols-2">
+          <div className="space-y-4">
+            <div className="rounded-lg bg-primary/10 p-3">
+              <h4 className="font-semibold text-lg">{kin.name}</h4>
+              <p className="text-sm text-muted-foreground mb-2">
+                {kin.species.name} <strong>·</strong> {kin.ancestry}
+              </p>
+              <p className="text-sm text-muted-foreground">{kin.description}</p>
             </div>
+
+            {/* Base Stats */}
+            <section className="space-y-2">
+              <h3 className="mb-2 flex items-center gap-2 font-semibold">
+                <Heart className="h-5 w-5 text-danger" />
+                Health
+              </h3>
+              <div className="space-y-2">
+                <div>
+                  <div className="mb-1 flex items-center space-x-2">
+                    <div className="text-sm font-medium">Body</div>
+                    <div className="text-sm font-semibold">{kin.body}</div>
+                  </div>
+                  <SpeciesHealthBar
+                    value={kin.body}
+                    maxValue={10}
+                    color="danger"
+                  />
+                </div>
+                <div>
+                  <div className="mb-1 flex items-center space-x-2">
+                    <div className="text-sm font-medium">Mind</div>
+                    <div className="text-sm font-semibold">{kin.mind}</div>
+                  </div>
+                  <SpeciesHealthBar
+                    value={kin.mind}
+                    maxValue={10}
+                    color="good"
+                  />
+                </div>
+                <div>
+                  <div className="mb-1 flex items-center space-x-2">
+                    <div className="text-sm font-medium">Stamina</div>
+                    <div className="text-sm font-semibold">{kin.stamina}</div>
+                  </div>
+                  <SpeciesHealthBar
+                    value={kin.stamina}
+                    maxValue={10}
+                    color="info"
+                  />
+                </div>
+              </div>
+            </section>
           </div>
 
-          {/* Speed */}
-          <div className="space-y-4 pt-6 border-t border-muted-foreground/20">
-            <h3 className="font-semibold mb-4 flex items-center gap-2">
-              <ArrowLeftRight className="h-5 w-5" />
-              Speed
-            </h3>
-            <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-4">
-              {Object.entries(kin.speed)
-                .filter(([, value]) => value !== SpeedRating.None)
-                .map(([type, value]) => (
-                  <div key={type} className="flex items-center gap-2">
-                    <SpeedIcon type={type as Locomotion} size={16} />
-                    <div>
-                      <div className="text-sm font-medium">{type}</div>
-                      <div>
-                        {value === SpeedRating.None ? "-" : String(value)}
-                      </div>
+          <div className="border-t border-muted-foreground/20 pt-4 lg:border-none lg:pt-0 divide-y divide-muted-foreground/20 lg:pl-4">
+            {/* Speed */}
+            <section className="space-y-3 pb-3">
+              <h3 className="mb-2 flex items-center gap-2 font-semibold">
+                <ArrowLeftRight className="h-5 w-5" />
+                Speed
+              </h3>
+              <div className="grid grid-cols-2 lg:grid-cols-3 gap-3">
+                {Object.entries(kin.speed)
+                  .filter(([, value]) => value !== SpeedRating.None)
+                  .map(([type, value]) => (
+                    <div
+                      key={type}
+                      className="flex items-center gap-1 text-muted-foreground text-sm"
+                    >
+                      <SpeedIcon type={type as Locomotion} />
+                      <span>{type}:</span>
+                      <span className="text-foreground">{value === SpeedRating.None ? "-" : String(value)}</span>
                     </div>
-                  </div>
-                ))}
-            </div>
-          </div>
+                  ))}
+              </div>
+            </section>
 
-          {/* Senses */}
-          <div className="space-y-4 pt-6 border-t border-muted-foreground/20">
-            <h3 className="font-semibold mb-4 flex items-center gap-2">
-              <Radio className="h-5 w-5" />
-              Senses
-            </h3>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-              {[
-                SenseType.Sight,
-                SenseType.InfraredSight,
-                SenseType.Hearing,
-                SenseType.TremorHearing,
-                SenseType.Smell,
-              ]
-                .filter(
-                  (type) =>
-                    kin.senses.keen.includes(type) ||
-                    kin.senses.poor.includes(type),
-                )
-                .map((type) => (
-                  <div key={type} className="flex items-center gap-4">
-                    <SenseIcon type={type} />
-                    <div>
-                      <div className="text-sm font-medium">{type}</div>
-                      <div>
+            {/* Senses */}
+            <section className="space-y-3 py-3">
+              <h3 className="mb-2 flex items-center gap-2 font-semibold">
+                <Radio className="h-5 w-5" />
+                Senses
+              </h3>
+              <div className="grid grid-cols-2 lg:grid-cols-3 gap-3">
+                {[
+                  SenseType.Sight,
+                  SenseType.InfraredSight,
+                  SenseType.Hearing,
+                  SenseType.TremorHearing,
+                  SenseType.Smell,
+                ]
+                  .filter(
+                    (type) =>
+                      kin.senses.keen.includes(type) ||
+                      kin.senses.poor.includes(type),
+                  )
+                  .map((type) => (
+                    <div
+                      key={type}
+                      className="flex items-center gap-1 text-muted-foreground text-sm"
+                    >
+                      <SenseIcon type={type} />
+                      <span>{type}:</span>
+                      <span className="text-foreground">
                         {kin.senses.keen.includes(type)
                           ? "Keen"
                           : kin.senses.poor.includes(type)
                             ? "Poor"
                             : "-"}
-                      </div>
+                      </span>
                     </div>
-                  </div>
-                ))}
-            </div>
-          </div>
-
-          {/* Skills */}
-          <div className="space-y-4 pt-6 border-t border-muted-foreground/20">
-            <h3 className="font-semibold mb-4 flex items-center gap-2">
-              <ChartNoAxesColumn className="h-5 w-5" />
-              Skill Modifiers
-            </h3>
-            {Object.keys(kin.skillModifiers).length > 0 ? (
-              <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-4">
-                {Object.entries(kin.skillModifiers).map(
-                  ([skill, value]) => (
-                    <div key={skill} className="flex items-center gap-2">
-                      <SkillIcon type={skill as SkillType} />
-                      <div>
-                        <div className="text-sm font-medium">{skill}</div>
-                        <div>{value > 0 ? `+${value}` : String(value)}</div>
-                      </div>
-                    </div>
-                  ),
-                )}
+                  ))}
               </div>
-            ) : (
-              <p className="text-sm text-muted-foreground h-[48px]">
-                No skill modifiers
-              </p>
-            )}
+            </section>
+
+            {/* Skills */}
+            <section className="space-y-3 pt-3">
+              <h3 className="mb-2 flex items-center gap-2 font-semibold">
+                <ChartNoAxesColumn className="h-5 w-5" />
+                Skill Modifiers
+              </h3>
+              {Object.keys(kin.skillModifiers).length > 0 ? (
+                <div className="grid grid-cols-2 lg:grid-cols-3 gap-3">
+                  {Object.entries(kin.skillModifiers).map(
+                    ([skill, value]) => (
+                      <div
+                        key={skill}
+                        className="flex items-center gap-1 text-muted-foreground text-sm"
+                      >
+                        <SkillIcon type={skill as SkillType} />
+                        <span>{skill}:</span>
+                        <span className="text-foreground">{value > 0 ? `+${value}` : String(value)}</span>
+                      </div>
+                    ),
+                  )}
+                </div>
+              ) : (
+                <p className="text-sm text-muted-foreground h-[48px]">
+                  No skill modifiers
+                </p>
+              )}
+            </section>
           </div>
 
           {/* Armour */}

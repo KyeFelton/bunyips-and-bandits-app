@@ -14,7 +14,7 @@ export const Birim: Kin = {
   languages: ["Birim", "Englorian"],
   name: "Birim",
   description:
-    "Elusive reptiles that shelter in caves by day and wander the deserts of Downunda by night. Though rarely seen by outsiders, they are often perceived as protectors or bad fortune by the superstitious.",
+    "Elusive reptiles that shelter in caves by day and wander the deserts of Downunda by night.",
   imageSrc,
   size: CreatureSize.Large,
   body: 6,
